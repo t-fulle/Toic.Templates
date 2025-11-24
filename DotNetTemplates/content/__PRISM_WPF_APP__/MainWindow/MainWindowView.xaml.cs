@@ -12,7 +12,7 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
 
-namespace ROOT_NAMESPACE
+namespace __ROOT_NAMESPACE__
 {
     /// <summary>
     /// Interaction logic for MainWindowView.xaml

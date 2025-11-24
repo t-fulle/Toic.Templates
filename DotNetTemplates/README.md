@@ -1,3 +1,10 @@
+# CheetSheet
+```powershell
+
+dotnet new uninstall "R:\Toic.Templates\DotNetTemplates\content"
+dotnet new install "R:\Toic.Templates\DotNetTemplates\content"
+```
+
 # Installing Templates
 
 **Install a single DotNetTemplate from its subdirectory**
@@ -49,6 +56,11 @@ dotnet new uninstall "R:\Toic.Templates\DotNetTemplates\content"
 
 
 # Examples:
+
+[Avalonia templates](https://github.com/AvaloniaUI/avalonia-dotnet-templates/blob/main/Avalonia.Templates.csproj)
+
+https://github.com/dotnet/dotnet-template-samples
 https://github.com/dotnet/templating/tree/main/dotnet-template-samples
+
 
 https://github.com/dotnet/templating/wiki/Reference-for-template.json

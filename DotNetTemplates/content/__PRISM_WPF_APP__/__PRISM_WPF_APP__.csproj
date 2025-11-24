@@ -2,8 +2,8 @@
     
     
     <PropertyGroup>
-        <Product>PrismWpfApp</Product>
-        <RootNamespace>ROOT_NAMESPACE</RootNamespace>
+        <Product>__PRISM_WPF_APP__</Product>
+        <RootNamespace>__ROOT_NAMESPACE__</RootNamespace>
 
         <TargetFrameworks>$(DotNetWindows)</TargetFrameworks>
         

@@ -7,7 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace ROOT_NAMESPACE
+namespace __ROOT_NAMESPACE__
 {
     /// <summary>
     /// ADD SUMMARY

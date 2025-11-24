@@ -1,8 +1,8 @@
 ﻿<prism:PrismApplication
-    x:Class="ROOT_NAMESPACE.App"
+    x:Class="__ROOT_NAMESPACE__.App"
     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
     xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-    xmlns:local="clr-namespace:ROOT_NAMESPACE"
+    xmlns:local="clr-namespace:__ROOT_NAMESPACE__"
     xmlns:prism="http://prismlibrary.com/">
     <Application.Resources />
 </prism:PrismApplication>
